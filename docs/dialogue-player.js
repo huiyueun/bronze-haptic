@@ -14,8 +14,8 @@ export class DialoguePlayer {
   this.media.src=line.src;this.onLine(line);
   const result=this.media.play();
   result?.catch(error=>{if(generation!==this.generation)return;
-   // Browser gesture restrictions: keep the queue, let native Play resume it.
-   if(error.name==='NotAllowedError')this.onError('녹음을 들으려면 아래 재생 버튼을 눌러 주세요.');
+   // Browser gesture restrictions: the user can retry through a chapter listening button.
+   if(error.name==='NotAllowedError')this.onError('녹음을 들으려면 이 장 녹음 듣기 또는 소리로 듣기를 눌러 주세요.');
    else this.fail();
   });
  }

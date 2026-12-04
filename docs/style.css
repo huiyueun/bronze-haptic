@@ -230,15 +230,12 @@ dialog{border:1px solid var(--line);border-radius:16px;background:var(--paper);c
 
 #guide .g-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}
 #activation .cover-links{grid-template-columns:repeat(2,minmax(0,1fr))}
-#guide-recording{display:block;width:100%;margin:1rem 0}
-#guide .recording-order{font-size:1rem}
 @media(max-width:540px){#guide .g-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
 #guide .g-tabs button,#guide .g-sub{word-break:keep-all}
 
 /* 대사 녹음: 모든 재생 동작은 키보드와 스크린리더로도 선택 가능 */
-.dialogue-controls{display:flex;gap:8px;flex-wrap:wrap}
-#guide .dialogue-controls button,#guide .chapter-listen{min-height:48px;padding:10px 14px;font-size:1rem;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+#guide .chapter-listen{min-height:48px;padding:10px 14px;font-size:1rem;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
 #guide .chapter-listen{margin:8px 0}
 #dialogue-audio{width:100%;display:block;margin:12px 0 20px}
 #guide #dialogue-status{font-size:1rem}
