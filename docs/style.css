@@ -214,3 +214,24 @@ dialog{border:1px solid var(--line);border-radius:16px;background:var(--paper);c
 #activation .cover-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:18px}
 #activation .cover-links .guide-link{margin:0;padding:8px 2px;min-height:48px;font-size:.9375rem}
 @media(max-height:560px){#activation{padding-top:20px;padding-bottom:16px}#activation h2{margin-bottom:10px}#activation #activation-shake{margin-bottom:14px}}
+
+/* 교수님 대화 각본 및 녹음 */
+
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.g-script .g-toc{margin:.4em 0 .8em}
+.g-script details{border-top:1px solid currentColor;padding:.2em 0 .6em}
+.g-script summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.4em;list-style-position:inside}
+.g-script summary h4{display:inline;margin:0;font-size:1em}
+.g-script .sd{font-style:italic;margin:.6em 0}
+.g-script p.line{margin:.45em 0}
+.g-script p.line b{margin-right:.3em}
+.g-script .note,.g-script .note-src{font-size:.95em;border-top:1px solid currentColor;padding-top:.8em;margin-top:1.2em}
+.g-script .note-src{border-top:0;margin-top:.4em;padding-top:0}
+
+#guide .g-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}
+#activation .cover-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+#guide-recording{display:block;width:100%;margin:1rem 0}
+#guide .recording-order{font-size:1rem}
+@media(max-width:540px){#guide .g-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+#guide .g-tabs button,#guide .g-sub{word-break:keep-all}

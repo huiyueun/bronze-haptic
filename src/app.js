@@ -73,15 +73,15 @@ function select(i){tactile?.end();const previous=selected;stopSound();selected=(
 async function audio(){try{if(!audioContext){audioContext=new(window.AudioContext||window.webkitAudioContext)();master=audioContext.createGain();master.gain.value=.55;compressor=audioContext.createDynamicsCompressor();compressor.threshold.value=-16;compressor.ratio.value=8;master.connect(compressor);compressor.connect(audioContext.destination);}await audioContext.resume();return audioContext.state==='running';}catch{return false;}}
 async function loadSamples(index){
  const id=TYPES[index].id;if(sampleBuffers.has(id))return sampleBuffers.get(id);
- if(!sampleLoads.has(id))sampleLoads.set(id,Promise.all([0,1,2].map(async n=>{const r=await fetch(`audio/${id}-${n}.wav`);if(!r.ok)throw new Error('Recording load failed');return audioContext.decodeAudioData(await r.arrayBuffer());})).then(buffers=>{sampleBuffers.set(id,buffers);return buffers;}).catch(error=>{sampleLoads.delete(id);throw error;}));
+ if(!sampleLoads.has(id))sampleLoads.set(id,Promise.all([0,1,2].map(async n=>{const r=await fetch(`audio/professor-${id}-${n}.wav`);if(!r.ok)throw new Error('Recording load failed');return audioContext.decodeAudioData(await r.arrayBuffer());})).then(buffers=>{sampleBuffers.set(id,buffers);return buffers;}).catch(error=>{sampleLoads.delete(id);throw error;}));
  return sampleLoads.get(id);
 }
 function soundEvent(p,index,at){
  const type=TYPES[index],buffers=sampleBuffers.get(type.id);if(!buffers||audioContext?.state!=='running')return;
  const cursor=sampleCursor.get(type.id)||0;sampleCursor.set(type.id,cursor+1);
  const source=audioContext.createBufferSource(),gain=audioContext.createGain();source.buffer=buffers[cursor%buffers.length];
- // Keep the recorded timbre: tilt and successive contacts vary playback by at most 4%.
- const rate=clamp(1+(p.frequency/type.base-1)*.2,.96,1.04);source.playbackRate.value=rate;
+ // Preserve the professor recording pitch; motion still controls impact timing and gain.
+ const rate=1;source.playbackRate.value=rate;
  gain.gain.setValueAtTime(p.amplitude*1.8,at);source.connect(gain);gain.connect(master);
  if(voices.size>=24){const oldest=voices.values().next().value;try{oldest.stop();}catch{}voices.delete(oldest);}
  voices.add(source);source.onended=()=>{voices.delete(source);source.disconnect();gain.disconnect();};source.start(at);source.stop(at+source.buffer.duration/rate+.01);
