@@ -1,0 +1,301 @@
+{
+  "source": "bronze-dialogue-voices-20261204.zip · 사용자 제공",
+  "mapping": "사용자가 지정한 대사 순서, 지문 제외 42개",
+  "processing": "원본 MP3 그대로 사용",
+  "lines": [
+    {
+      "number": 1,
+      "file": "line-01.mp3",
+      "text": "조합식쌍두령: 형님들, 다 갔어요. 이제 말해도 돼요.",
+      "duration": 6.24,
+      "sha256": "9d4b4efa67aea5f5f7f4ab639c515a7245dc1c7f68ba673e1cbf5b451546bb48"
+    },
+    {
+      "number": 2,
+      "file": "line-02.mp3",
+      "text": "팔주령: 천천히 하렴. 우리 목소리는 이천 년 넘게 쉬었단다.",
+      "duration": 5.28,
+      "sha256": "e6ce5578861af9d284f850f1383a81fcd174d5796363d6d642cfe62ebcf61b82"
+    },
+    {
+      "number": 3,
+      "file": "line-03.mp3",
+      "text": "조합식쌍두령: 오늘 어떤 아이가 유리 앞에서 그러더라고요. “방울이니까 딸랑딸랑 소리가 나겠지?”",
+      "duration": 8.8,
+      "sha256": "2f385c69c9a71df07b8688cb88d045f9091f408f28d7166575a7d2cdb43ef59d"
+    },
+    {
+      "number": 4,
+      "file": "line-04.mp3",
+      "text": "팔주령: 허허. 그 아이가 내 소리를 한 번만 들었더라면.",
+      "duration": 5.2,
+      "sha256": "9feb02d8cd527885b6552a6cca1de1068af965c6f957ffbd01295cd78ff14858"
+    },
+    {
+      "number": 5,
+      "file": "line-05.mp3",
+      "text": "조합식쌍두령: 형님 소리는 어떤데요?",
+      "duration": 3.6,
+      "sha256": "3c7d16673de01922792f75df7fc5034653079fa015549ab865614b3cc9524b2e"
+    },
+    {
+      "number": 6,
+      "file": "line-06.mp3",
+      "text": "팔주령: 내 여덟 방울 속에는 쇠구슬이 하나씩 들어 있어. 흔들면 여덟 구슬이 한꺼번에 구르지.",
+      "duration": 6.64,
+      "sha256": "911431cf1e7ef2a37adf34b5bafda03a5d0a4fa5ead5318e182f0dad6da02219"
+    },
+    {
+      "number": 7,
+      "file": "line-07.mp3",
+      "text": "쌍두령 하나: 하나만 울리면 딸그랑,",
+      "duration": 2.32,
+      "sha256": "eea75287ef86b83688af3fb2ae41cc113c53959c02bc3a15ec9d3648fe706849"
+    },
+    {
+      "number": 8,
+      "file": "line-08.mp3",
+      "text": "쌍두령 둘: 둘이 울리면 딸그랑 딸그랑.",
+      "duration": 2.32,
+      "sha256": "a388340dedcea37e2c5f9f77f7a32bbfc094b9019a0aa87b77a2a2a854dd8471"
+    },
+    {
+      "number": 9,
+      "file": "line-09.mp3",
+      "text": "팔주령: 그런데 여덟이 함께 울리면 달라진다. 소리의 물결이 서로 겹치고 합쳐져서, 낱낱의 딸그랑은 사라지고 하나의 커다란 울음이 남지. 윙, 윙 하고 공기가 떨리는 소리야.",
+      "duration": 15.76,
+      "sha256": "7376970869ff91153156e5ce932d51c22dccaf2a8f29d9e56faaa25bee8992be"
+    },
+    {
+      "number": 10,
+      "file": "line-10.mp3",
+      "text": "조합식쌍두령: 몸이 떨리는 것 같아요.",
+      "duration": 3.6,
+      "sha256": "f0e2ceff1487390b2e372c175d29cdca113308cf2ef7479a22b16ff6e16556c2"
+    },
+    {
+      "number": 11,
+      "file": "line-11.mp3",
+      "text": "팔주령: 그래, 귀보다 가슴이 먼저 듣는 소리란다.",
+      "duration": 4.16,
+      "sha256": "032344afb35ae2a108223c30afe3ed8754ed499150b97ae88f70b5a981ffa2f3"
+    },
+    {
+      "number": 12,
+      "file": "line-12.mp3",
+      "text": "조합식쌍두령: 그렇게 무서운 소리를 어디에 썼어요?",
+      "duration": 4.56,
+      "sha256": "e8be2e755bf131f25d8c718da65a12a7f2adff79e6ccb96756ae35e26878bc18"
+    },
+    {
+      "number": 13,
+      "file": "line-13.mp3",
+      "text": "팔주령: 내 등 한가운데를 만져 보렴. 작은 고리가 하나 있지? 끈을 꿰어 옷에 단단히 붙일 수 있는 고리야.",
+      "duration": 8.48,
+      "sha256": "8ff90a2b978303424f74afad5c59c9504c5b8a982e03f8b7f8a333d4693c8b82"
+    },
+    {
+      "number": 14,
+      "file": "line-14.mp3",
+      "text": "쌍두령 하나: 그럼 형님은 누군가의 가슴에 달려 있었던 거예요?",
+      "duration": 3.92,
+      "sha256": "0b12582fea098f19b693271b3dd404c4397a9bc2ac6cde804619e854120cc871"
+    },
+    {
+      "number": 15,
+      "file": "line-15.mp3",
+      "text": "팔주령: 사람들은 그렇게 짐작한단다. 전사들의 가슴에 붙어, 그이가 달려 나갈 때마다 여덟 방울이 한꺼번에 울었을 거라고. 햇빛에 번쩍이는 청동, 가슴에서 터져 나오는 윙윙 소리. 맞은편의 적은 겁을 먹었겠지.",
+      "duration": 18.16,
+      "sha256": "c761624e6be9a0355c1458170fcaf75786a2534fbdef3a8ca14b930fb6c3a355"
+    },
+    {
+      "number": 16,
+      "file": "line-16.mp3",
+      "text": "조합식쌍두령: 간두령 형님들은요? 형님들은 고리가 없잖아요.",
+      "duration": 6.56,
+      "sha256": "871b9f2ecd77ea84b23237263b5d6f251a9a9e4d1cafe4714273ad153777b935"
+    },
+    {
+      "number": 17,
+      "file": "line-17.mp3",
+      "text": "간두령: 우리 아래쪽은 속이 비어 있어. 긴 막대기 끝에 끼우라고 그렇게 생긴 거야.",
+      "duration": 5.28,
+      "sha256": "1ee2ef1789be18c72bfb8419516ae9c3bdc27698653fbbccbf2999cf3649af45"
+    },
+    {
+      "number": 18,
+      "file": "line-18.mp3",
+      "text": "간두령: 막대기 한쪽 끝에 하나, 다른 쪽 끝에 또 하나. 우리 둘이 양 끝에 꽂히면 한 자루의 봉이 되지.",
+      "duration": 7.44,
+      "sha256": "1ed10fd9e2b9350ff9d58828a7b8a58cba576c03c437f794c49f2ce789ff0e3c"
+    },
+    {
+      "number": 19,
+      "file": "line-19.mp3",
+      "text": "쌍두령 둘: 우리처럼 양 끝에서 울리는 거네요! 우리는 작은 막대, 형님들은 큰 막대.",
+      "duration": 7.04,
+      "sha256": "356fbeeb6c6477f65dc8fd06f1130315eeacc50ba704df552222917ea6f683f1"
+    },
+    {
+      "number": 20,
+      "file": "line-20.mp3",
+      "text": "간두령: 그렇지. 봉을 휘두르면 양 끝에서 소리가 번갈아 울렸어.",
+      "duration": 4.560979,
+      "sha256": "3b4098215706410e4a520be5823a817965a2044bbe7952d04b35eda8d24e7dc1"
+    },
+    {
+      "number": 21,
+      "file": "line-21.mp3",
+      "text": "조합식쌍두령: 궁금한 게 있어요. 구슬은 어떻게 방울 안에 들어갔어요? 구멍보다 크잖아요.",
+      "duration": 9.52,
+      "sha256": "5f13e9f43236a8ce84476bf852cf5f44d405f11d698a439a9033e7234f769134"
+    },
+    {
+      "number": 22,
+      "file": "line-22.mp3",
+      "text": "팔주령: 좋은 질문이야. 나는 구슬이 먼저 태어났단다.",
+      "duration": 4.96,
+      "sha256": "29c49385ea84952797ffcc1250d235dd1777ba743892194c98fb86bcb089ea28"
+    },
+    {
+      "number": 23,
+      "file": "line-23.mp3",
+      "text": "팔주령: 장인은 먼저 쇠구슬을 따로 만들었어. 그다음 내 모양을 새긴 거푸집 속, 여덟 방울 자리에 그 구슬을 하나씩 넣었지. 그리고 그 위로 뜨거운 쇳물을 부었어.",
+      "duration": 12.48,
+      "sha256": "de58783433b320a7603487a6304aef441872b86135b15c8090b2d87762eedc93"
+    },
+    {
+      "number": 24,
+      "file": "line-24.mp3",
+      "text": "쌍두령 하나: 쇳물이 구슬을 감싸면서 굳었구나.",
+      "duration": 3.04,
+      "sha256": "8970af3b1cd409d862c09fd9207771e4b3444ac52bcb4f67d831a13d8b67117b"
+    },
+    {
+      "number": 25,
+      "file": "line-25.mp3",
+      "text": "팔주령: 맞아. 미리 만든 것과 새로 붓는 것을 하나로 합쳐 짓는다고 해서 합주법이라고 부른단다. 그래서 내 구슬은 태어날 때부터 방울 속에 갇혀 있었어.",
+      "duration": 12.8,
+      "sha256": "71084e703a5e6e7e62fafffa6b7aa29886bf0e3eeb0bd9ead0b2a5b8de26308b"
+    },
+    {
+      "number": 26,
+      "file": "line-26.mp3",
+      "text": "조합식쌍두령: 간두령 형님들도 같은 방법이에요?",
+      "duration": 4.64,
+      "sha256": "3d5fd16405b02f19455e902de5c2ed052cee2c4535e616adac965cec17ce3935"
+    },
+    {
+      "number": 27,
+      "file": "line-27.mp3",
+      "text": "간두령: 우리도 구슬이 먼저야. 장인은 쇳물을 부어 구슬부터 만들었어.",
+      "duration": 4.96,
+      "sha256": "c0905c333539ae12ddc53478567fa7f7bd48c82d602318a5dd8f3153e5c8d03b"
+    },
+    {
+      "number": 28,
+      "file": "line-28.mp3",
+      "text": "간두령: 그 구슬을 넣고 우리 몸 안쪽의 빈 자리가 될 속틀을 만들었지.",
+      "duration": 4.48,
+      "sha256": "0420cc6ddad43d890de5ea477a67b6a769250536589c813548994c2ad5ba67fa"
+    },
+    {
+      "number": 29,
+      "file": "line-29.mp3",
+      "text": "간두령: 그다음 밀랍을 녹여 우리 모양을 조각했어. 포탄 같은 몸, 길게 찢어진 울림구멍, 촘촘한 줄무늬까지. 그 밀랍 몸 안에 속틀을 넣어 모양을 완성했지.",
+      "duration": 11.52,
+      "sha256": "f18c4e3846b1c807671003ef62fda6a6fa91abb516dcaab2156dc8befa501585"
+    },
+    {
+      "number": 30,
+      "file": "line-30.mp3",
+      "text": "쌍두령 둘: 밀랍이면 초 만드는 그거요? 그럼 형님들은 처음엔 말랑했던 거예요?",
+      "duration": 5.68,
+      "sha256": "392685d5feb4d0636b84aed69ec976199b337ab377ae5e6a07f6e555e264f977"
+    },
+    {
+      "number": 31,
+      "file": "line-31.mp3",
+      "text": "간두령: 그래. 그 말랑한 밀랍 위에 고운 주물사를 겹겹이 입혔어. 그러고는 그늘에 두었지. 열흘에서 스무 날 동안, 햇볕도 불도 없이 저절로 마르기를 기다렸어.",
+      "duration": 11.36,
+      "sha256": "256cccceba50ebdc4d1de9fd6b5c6c523f1c865ae818f81afa5a0d84ee6214c8"
+    },
+    {
+      "number": 32,
+      "file": "line-32.mp3",
+      "text": "조합식쌍두령: 스무 날이나요?",
+      "duration": 3.520042,
+      "sha256": "08cfcbf705b26c0ab82de1152a5a2220b20db5c03cd0afcb050da3b9770d2852"
+    },
+    {
+      "number": 33,
+      "file": "line-33.mp3",
+      "text": "간두령: 서두르면 갈라지거든. 다 마르면 천 도의 불에 구웠어. 흙은 단단한 도기처럼 굳고, 안의 밀랍은 녹아 흘러나와 사라졌지.",
+      "duration": 9.36,
+      "sha256": "b5769cc1fbb6683fd322195247e5eeafcc5aba98fc952e692cf09eae87f6dc95"
+    },
+    {
+      "number": 34,
+      "file": "line-34.mp3",
+      "text": "팔주령: 밀랍이 떠난 빈 자리에 청동이 들어앉은 거구나.",
+      "duration": 4.16,
+      "sha256": "026b269282267f247cc36a141d31ed65172f08fc88f07e044017406f369010a9"
+    },
+    {
+      "number": 35,
+      "file": "line-35.mp3",
+      "text": "간두령: 맞아. 우리 몸은 사라진 밀랍의 모양 그대로야. 그래서 우리 줄무늬 하나하나에 장인의 손끝이 남아 있어.",
+      "duration": 8.0,
+      "sha256": "aec31ed9d8d78bd21ab07da6d85359706787c592a61ac04557325f2e889b1db3"
+    },
+    {
+      "number": 36,
+      "file": "line-36.mp3",
+      "text": "조합식쌍두령: 구슬이 먼저 태어나고, 밀랍이 녹아 사라지고, 불 속에서 단단해지고… 우리는 정말 오래 걸려서 태어났네요.",
+      "duration": 11.2,
+      "sha256": "52a5ebc7fbeb0a39b0e962dd5a8368275596a134a1f582bfee348b27691003cf"
+    },
+    {
+      "number": 37,
+      "file": "line-37.mp3",
+      "text": "팔주령: 그리고 이제는 유리장 안에서 조용히 있어야 하지.",
+      "duration": 4.56,
+      "sha256": "69b11b6d831c05f2984383f0f57375805014cc2b1beb1db9d02adaa3eb69f2a7"
+    },
+    {
+      "number": 38,
+      "file": "line-38.mp3",
+      "text": "간두령: 그래도 오늘은 달라. 누군가가 손바닥 안에서 우리를 흔들고 있거든.",
+      "duration": 5.760979,
+      "sha256": "ae5a00caf04bc5cc3f8d4be04763841109b0315633e054e97853c0d46340f900"
+    },
+    {
+      "number": 39,
+      "file": "line-39.mp3",
+      "text": "쌍두령 하나: 눈으로 보는 사람도,",
+      "duration": 2.4,
+      "sha256": "f4b3b00be9c11de84d2b3aad835b8a375be56e082b9d63ca3b644d9f261146c9"
+    },
+    {
+      "number": 40,
+      "file": "line-40.mp3",
+      "text": "쌍두령 둘: 손끝으로 더듬는 사람도,",
+      "duration": 2.4,
+      "sha256": "f713b39b0de07465e55d71b7264fb67c7b4f7a495f58a84bfedd67fb3b4570b7"
+    },
+    {
+      "number": 41,
+      "file": "line-41.mp3",
+      "text": "팔주령: 귀로 듣는 사람도 같은 윙윙 소리를 듣지.",
+      "duration": 3.12,
+      "sha256": "26a6768729c00a95540aaf8d294c35fb7d0c91b3d3392ab116ec554bcc260832"
+    },
+    {
+      "number": 42,
+      "file": "line-42.mp3",
+      "text": "조합식쌍두령: 그럼 한 번 더 흔들어 주세요. 이번엔 가슴으로 들어 보세요.",
+      "duration": 7.44,
+      "sha256": "fb13fb8857b9f1cc0fc8fcf5c3935a20f74639b41471e6e14dc2575078db1a88"
+    }
+  ]
+}
