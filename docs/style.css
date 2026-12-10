@@ -241,3 +241,42 @@ dialog{border:1px solid var(--line);border-radius:16px;background:var(--paper);c
 #guide #dialogue-status{font-size:1rem}
 
 #dialogue-audio[hidden]{display:none}
+
+/* 대화의 관련 대사 앞에 놓인 설명 그림 */
+#guide .dialogue-illustration{margin:18px 0 20px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+#guide .dialogue-illustration img{display:block;width:100%;height:auto}
+
+/* The ZIP story, inside the existing guide dialog. */
+#guide.story-mode{width:min(640px,calc(100vw - 24px));height:min(850px,94dvh);max-height:94dvh;overflow:hidden;padding-bottom:0}
+#guide.story-mode[open]{display:flex;flex-direction:column}
+#guide.story-mode .g-head{position:static;padding:10px 16px 4px;flex-shrink:0}
+#guide.story-mode .g-sub,#guide.story-mode>.g-act,#guide.story-mode .story-heading{display:none}
+#guide.story-mode .g-tabs{position:static;display:flex;overflow-x:auto;flex-shrink:0;padding:4px 12px 8px;gap:5px}
+#guide.story-mode .g-tabs button{flex:0 0 auto;padding:6px 12px;font-size:.9rem;min-height:44px}
+#guide.story-mode #gp-story{display:flex;flex-direction:column;min-height:0;flex:1;padding:0 14px 10px;overflow:auto}
+.story-player{display:flex;flex-direction:column;flex:1;min-height:0}
+.story-toolbar{display:flex;align-items:center;gap:8px;padding:8px 0;flex-shrink:0}
+.story-toolbar select{width:0;flex:1;min-height:44px;border:1px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink);font:inherit;font-size:.95rem;padding:6px 9px;text-overflow:ellipsis}
+#story-count{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.story-scene{position:relative;isolation:isolate;overflow:hidden;border-radius:13px;background:#18212a;flex:1 1 250px;min-height:100px;max-height:320px}
+.story-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.65)}
+#story-character{position:absolute;left:15%;bottom:0;width:70%;height:94%;object-fit:contain;filter:drop-shadow(0 8px 12px #0007)}
+#story-example{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#eee5d7}
+#story-example[hidden]{display:none}
+.has-example #story-character{left:8px;right:auto;bottom:2px;width:29%;height:54%;object-position:center bottom;background:none;border:0;border-radius:0;padding:0;filter:drop-shadow(0 3px 3px #241a1640);pointer-events:none}
+.has-example[data-side="right"] #story-character{left:auto;right:8px;transform:scaleX(-1)}
+.story-speech{flex:0 1 auto;min-height:90px;max-height:190px;overflow:auto;padding:12px 2px 6px;scrollbar-width:thin}
+#story-speaker{display:block;color:var(--blue);font-size:1rem;margin-bottom:4px}
+#guide #story-text{font-size:1.1rem;line-height:1.65;margin:0;word-break:keep-all;overflow-wrap:anywhere}
+.story-controls{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:8px;padding:8px 0;flex-shrink:0}
+.story-controls button{min-height:48px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:inherit;font-size:1rem;font-weight:700}
+#story-play{background:var(--blue);color:white;border-color:var(--blue)}
+.story-controls button:disabled{opacity:.4}
+.story-transcript{flex-shrink:0;border-top:1px solid var(--line);font-size:.95rem}
+.story-transcript>summary{padding:10px 2px;min-height:44px;cursor:pointer}
+.story-transcript[open]{max-height:45dvh;overflow:auto}
+#guide.story-mode:has(.story-transcript[open]) .story-player{flex:none;min-height:400px}
+@media(max-width:540px){#guide.story-mode{width:calc(100vw - 12px);height:96dvh;max-height:96dvh;margin:auto;border-radius:16px}#guide.story-mode .g-head h2{font-size:1.2rem}#guide.story-mode #gp-story{padding-bottom:max(4px,env(safe-area-inset-bottom))}.story-scene{max-height:29dvh}.story-speech{max-height:27dvh}#guide.story-mode .g-tabs button{padding:6px 9px}}
+@media(max-height:560px){.story-scene{min-height:70px}.story-speech{min-height:60px}.story-transcript>summary{padding:4px 2px}.story-toolbar{padding:3px 0}}
+/* Keep playback controls anchored below the available dialogue area. */
+#guide.story-mode .story-speech{flex:1 1 110px;max-height:none;min-height:70px}

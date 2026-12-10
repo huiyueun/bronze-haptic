@@ -1,0 +1,13 @@
+{
+  "source": "User-provided bronze-dialogue-20261203.zip",
+  "assets": [
+    "palju",
+    "maknae",
+    "gandu",
+    "twin-one",
+    "twin-two",
+    "museum"
+  ],
+  "processing": "Original PNG assets resized and encoded to WebP for mobile. Original transparency preserved.",
+  "use": "Existing guide dialog story panel; characters alternate with preserved 6 explanatory illustrations; original 42 recordings and transcript retained."
+}
