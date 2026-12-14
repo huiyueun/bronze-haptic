@@ -1,0 +1,101 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>청동의 울림 · 들녘 11</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff5dc;background:#25261d;font:15px system-ui}canvas,body:before{position:fixed;inset:0;touch-action:none}body:before{content:'';background:linear-gradient(90deg,#121811da,transparent 55%),linear-gradient(transparent 60%,#11160dee);pointer-events:none;z-index:1}header,main,footer{position:fixed;z-index:2;left:5%;right:5%;display:flex;align-items:center;justify-content:space-between}header{top:5%;font:22px serif;letter-spacing:4px}main{top:31%;display:block;right:auto;width:26%}footer{bottom:5%;gap:14px}small{letter-spacing:3px;color:#f5cc86}h1{font:clamp(38px,5vw,82px) serif;margin:16px 0}p{line-height:1.8;max-width:290px}button,select{font:inherit;border:1px solid #fff5dc66;background:#161c18a6;border-radius:30px;color:inherit;padding:11px 18px;cursor:pointer}button:hover,[aria-pressed=true],#ring{background:#f6dbab;color:#262419}#ring{padding:14px 30px;margin-top:10px}nav{display:flex;gap:5px}dialog{max-width:min(440px,90%);background:#20251f;color:inherit;border:1px solid tan;padding:30px}dialog::backdrop{background:#0007}#state{font-size:13px;display:block;margin-top:12px}canvas{cursor:grab}
+@media(max-width:850px){main{top:56%;width:90%}h1{font-size:32px;margin:5px 0}p{margin:4px 0;font-size:13px;max-width:none}footer{flex-direction:column-reverse;bottom:2%;gap:6px}button,select{font-size:12px;padding:9px}header{font-size:16px;top:3%}#ring{position:absolute;right:0;top:0;padding:10px 16px}body:before{background:linear-gradient(#1118,transparent 22%,transparent 40%,#121713ef 65%)}}
+
+#ride{display:none}.riding main,.riding footer{display:none}.riding #ride{display:flex;position:fixed;bottom:3%;left:5%;right:5%;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;z-index:3}
+.riding:before{background:linear-gradient(#141b1caf,transparent 18%,transparent 68%,#11160df5)}
+#ride strong,#ride span{display:block;margin:5px 0}#ride aside{font-size:13px;color:#f5dbb6;width:100%}progress{accent-color:#ffc876}#both{background:#f6dbab;color:#221c17}header div{letter-spacing:0;font:15px system-ui}
+
+#options{display:none}.riding #options{position:fixed;display:flex;flex-wrap:wrap;gap:6px;top:12%;left:5%;right:5%;z-index:3;font-size:13px}#options select,#options button{padding:7px 12px;background:#161b18dd}#options option{color:white;background:#171e18}#options button[aria-pressed=true]{color:#ffc972}#ride aside{background:#14191299;padding:4px 8px;border-radius:5px}
+@media(max-width:850px){#options select,#options button,#ride button{font-size:11px;padding:6px}#ride aside{font-size:11px}#ride strong,#ride span{display:inline;margin-right:10px}}
+#ride button{padding:9px 13px}#ride button:disabled{opacity:.55;cursor:default}
+#ride #both[aria-pressed=false]{background:#161c18cc;color:inherit}
+#timeline{width:100%;height:6px}#progress{font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid #ffd787;outline-offset:3px}
+@media(max-width:850px){#ride button{padding:6px}#ride>div{display:flex;gap:4px;flex-wrap:wrap}}
+
+#ritualPanel,.riding #ritual,.ceremony #mode,.ceremony main,.ceremony footer{display:none}
+.ceremony:before{background:linear-gradient(#111a19bb,transparent 24%,transparent 54%,#101710f5)}
+.ceremony #ritualPanel{display:block;position:fixed;bottom:4%;left:4%;right:4%;text-align:center;z-index:3}
+#ritualPanel p{max-width:none;margin:6px auto}#ritualPanel button{margin:3px;padding:9px 16px;background:#141c18de}
+#ritualPanel button:hover,#ritualPanel button[aria-pressed=true]{color:#ffe1a5;border-color:#ffd284}
+#ritualPanel aside{font-size:13px;color:#f5dbb6;margin-top:8px}
+#ritualState{font-size:18px;text-shadow:0 1px 5px #000}
+header div{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:850px){header{font-size:15px;letter-spacing:1px;flex-wrap:wrap;gap:5px}header div{gap:3px}header button,#ritualPanel button{padding:6px;font-size:12px}#ritualState{font-size:14px}#ritualPanel aside{font-size:11px}.riding #options{top:15%}}
+#trail,.ceremony #walk,.riding #walk,.walking #ritual,.walking #mode,.walking main,.walking footer{display:none}
+.walking #trail{position:fixed;display:block;z-index:3;bottom:3%;left:5%}#trail p{max-width:none;font-size:14px}
+.walking:before{background:linear-gradient(#18211d80,transparent 24%,transparent 70%,#121915ee)}
+header div{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end}header button{font-size:14px;padding:9px 13px}
+@media(max-width:850px){header button{padding:6px;font-size:11px}header div{max-width:65%}}
+.audioOnly canvas{visibility:hidden}.audioOnly{background:#121711}.audioOnly:before{background:none}#blind[aria-pressed=true]{color:#281d10;background:#ffd491}#trail{max-width:90vw;padding:14px 18px;background:#151a17df;border:1px solid #e8c18a54;border-radius:14px}
+#trail p{margin:.5em 0 0;color:#eadcc2}#trail button{padding:8px 12px;font-size:14px;margin:3px}
+#trail button[aria-pressed=true]{background:#f6ce94;color:#291d13}
+#shade{display:block;font-size:14px;margin:6px;color:#ffd798}
+#trail #hear{min-width:172px}#trail div{display:flex;flex-wrap:wrap}
+body.riding:before{background:linear-gradient(#111b21ac,transparent 26%,transparent 68%,#100e09ed),radial-gradient(ellipse at center,transparent 52%,#170e082f)}
+.riding #options{top:clamp(76px,11vh,120px)}
+.riding #ride{bottom:2.5%}
+.riding #options select,.riding #options button{border:1px solid #eee1bb47;background:#191e1ed9;border-radius:7px}
+#timeline{width:min(300px,65vw);height:5px}
+@media(max-width:850px){.riding header{top:10px;left:3%;right:3%;font-size:0}.riding header div{display:flex;flex-wrap:wrap;gap:3px}
+.riding #options{left:3%;right:3%;top:78px;gap:3px}.riding #ride{left:3%;right:3%;gap:4px}.riding #ride aside{line-height:1.3}.riding #ride button,.riding header button,.riding #options select,.riding #options button{padding:6px;font-size:11px}}
+@media(max-height:540px){.riding header{top:3px}.riding #options{top:40px}.riding #ride aside{display:none}.riding #ride{bottom:4px}}
+[hidden]{display:none!important}
+body header,body.riding header{top:max(14px,env(safe-area-inset-top));left:3%;right:3%;display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;font-size:19px;letter-spacing:2px}
+#tabs{max-width:none;flex-wrap:nowrap;border-radius:30px;background:#13201ed9;padding:4px;gap:0}
+#tabs button,#openSettings{font:600 14px system-ui;padding:11px 18px;white-space:nowrap;border:0;background:transparent}
+#tabs [aria-pressed=true]{background:#f6ddaf;color:#201908}
+#openSettings{justify-self:end;background:#13201ed9}
+#settings,#help{width:min(430px,94vw);max-height:88dvh;overflow:auto;padding:22px;border:1px solid #f1dca947;border-radius:20px;background:#152320;color:#fff6e4}
+#settings::backdrop,#help::backdrop{background:#040d0baa}
+.sheetTitle,#prefs{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.sheetTitle h2{margin:0;font:600 21px system-ui}
+#prefs{margin:18px 0;justify-content:flex-start}
+body.riding #settings #options{position:static;display:grid;grid-template-columns:1fr 1fr;margin-top:20px;gap:14px}
+#options label{display:grid;gap:6px;font:13px system-ui;color:#e2cfae}
+#settings #options select,#settings #options button{font-size:14px;width:100%;min-height:44px;padding:7px}
+#settings button,#prefs button{font-size:14px;min-height:42px;padding:8px 12px}
+#backHome{color:#f1d29a;line-height:2}
+body.riding #ride{width:min(940px,94vw);left:50%;right:auto;transform:translateX(-50%);background:#12201dec;box-shadow:0 10px 34px #10110d44;border:1px solid #ebd5ad42;padding:14px 18px;border-radius:19px;bottom:max(14px,env(safe-area-inset-bottom))}
+#ride>div:first-child{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:4px 12px}
+#ride #timeline{grid-column:1/-1;width:100%;min-width:210px}
+#ride #progress{font-size:13px;color:#eddbb7}
+#ride>div+div{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+#ride button{min-height:42px;font-size:14px}
+#ride #only[aria-pressed=true],#ride #both[aria-pressed=true]{outline:2px solid #ffd987;outline-offset:2px}
+#ride #both[aria-pressed=false]:has(~ #pause:not(:disabled)){background:transparent;color:inherit}
+#swap{display:block;margin:12px 0}
+#swap[hidden]{display:none}
+@media(max-width:930px){#wordmark{display:none}body header,body.riding header{grid-template-columns:auto auto;justify-content:space-between}#tabs button,#openSettings{font-size:13px;padding:11px clamp(8px,2.3vw,15px)}
+body.riding #ride{padding:10px;gap:6px;justify-content:center}#ride>div:first-child{width:100%}#ride #progress{text-align:right}#ride button{font-size:12px;padding:7px 10px}#ride>div+div{justify-content:center}#ride strong{font-size:13px}
+#trail p{display:none}#trail{padding:8px}#trail button{font-size:12px;padding:7px;margin:2px}}
+@media(max-width:540px){body.riding #ride button{padding:6px 8px;min-height:38px;font-size:12px}#ride #zoom{position:fixed;bottom:calc(100% + 8px);right:0;background:#172621df}#ride #mix{margin:0}#ride #progress{font-size:11px;margin:0}}
+@media(max-height:520px){#ride>div:first-child{display:none}body.riding #ride{width:auto;min-width:510px;bottom:5px;padding:4px}body header,body.riding header{top:4px}}
+#settings #options small{color:#e4c18b;font-size:13px}
+#settings #prefs [hidden]{display:none!important}
+#settings #prefs button{color:#fff6e4}
+#settings #prefs button[aria-pressed=true]{color:#202719}
+#ride strong,#ride span{margin:0}
+#trail{max-height:44dvh;overflow:auto}
+@media(max-width:540px){#ring{position:static;margin:4px}#swap{display:inline;margin:4px}main{top:55%}main p{display:none}main #state{font-size:11px;margin:4px}footer nav{display:flex;gap:2px}footer nav button{padding:8px;font-size:12px}footer{bottom:1%}}
+@media(max-width:360px){#tabs button,#openSettings{padding:10px 7px;font-size:12px}#settings #options{grid-template-columns:1fr!important}}
+</style>
+<header><span id="wordmark">청동의 울림</span>
+<div id="tabs" role="group" aria-label="장면 선택"><button data-place="museum">방울</button><button data-place="riding">기마병</button><button data-place="walking">마을</button><button data-place="ceremony">의례</button></div>
+<button id="openSettings" aria-haspopup="dialog">설정</button></header>
+<dialog id="settings" aria-label="체험 설정"><div class="sheetTitle"><h2>체험 설정</h2><button id="closeSettings">닫기</button></div>
+<section id="options"><small style="grid-column:1/-1;line-height:1.6">팔주령 부착은 가상 연출입니다. 소리는 고정된 위치에서 듣습니다. 카메라와 시간대 외에 인원·보법·부착·청취 조건을 바꾸면 재생이 초기화됩니다.</small><label>기마병 인원<select id="count" aria-label="기마병 인원"><option selected>1명</option><option>3명</option><option>5명</option><option>10명</option><option>20명</option></select></label><label>보법<select id="gait" aria-label="보법"><option>평보</option><option>속보</option><option>구보</option></select></label><label>카메라<select id="view" aria-label="카메라"><option>고정 관찰</option><option>대열 추적</option><option>기수 시점</option><option>자유 시점</option><option>팔주령 확대</option><option selected>선두 밀착 추적</option></select></label><label>시간대<select id="sun" aria-label="시간대"><option>새벽</option><option>낮</option><option selected>석양</option><option>밤</option></select></label><label>방울 위치<select id="mount" aria-label="방울 위치"><option>앞가슴 중앙</option><option>안장 옆</option></select></label><label>음향 방식<select id="ears" aria-label="음향 방식"><option>스테레오</option><option>헤드폰 HRTF</option></select></label><label>첫 열까지 청취 거리<select id="offset" aria-label="첫 열까지 청취 거리"><option value="2">청취 2 m</option><option selected value="4">청취 4 m</option><option value="8">청취 8 m</option></select></label><button id="metrics" aria-pressed="false">성능 표시</button><button id="nature" aria-pressed="false">바람과 새소리 꺼짐</button></section><div id="prefs"><button id="blind" aria-pressed="false">소리만</button><button id="voice" aria-pressed="false">음성 안내</button><button hidden id="walk" disabled>마을 탐험</button><button hidden id="ritual" disabled>의례 체험</button><button hidden id="mode" disabled>기마병 시뮬레이션</button> <button onclick="document.querySelector('#help').showModal()">전시 안내</button></div><a id="backHome" href="../#paljuryeong">소리와 진동 전시로 돌아가기</a></dialog><section id="trail"><div><button id="hear">방울 듣기</button><button id="walls" aria-pressed="true">가옥 음향 켜짐</button></div>
+<span id="shade" role="status"></span><div><button id="station0">1 팔주령</button><button id="station1">2 쌍두령</button><button id="station2">3 조합식쌍두령</button><button id="station3">4 간두령</button></div>
+<p>WASD 이동　·　← → 회전　·　Q/E 상하　·　Esc 복귀<br>번호로 한 곳을 반복 재생하고 집 뒤로 걸어가 보세요.</p></section>
+<main><small id="num"></small><h1 aria-live="polite">들녘을 여는 중</h1><p id="desc"></p><button id="swap" aria-pressed="false">사진 복원형 보기</button> <button id="ring" disabled>◖  흔들어 듣기  ◗</button><span id="state" role="status">드래그로 회전 · 방향키로 회전</span></main>
+<footer><nav aria-label="청동방울"></nav><label>듣는 거리　<select id="dist"><option value="1">1 m</option><option value="4">4 m</option><option value="12">12 m</option></select></label></footer>
+<section id="ride"><div><strong id="mix" aria-live="polite">기마병의 통과 · 12.5초</strong><span id="phaseNotice" role="status" style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden"></span><span id="progress"></span><progress id="timeline" aria-label="통과 시간" max="12.5" value="0"></progress></div><div><button id="zoom">팔주령 확대</button> <button id="only">A · 발굽</button> <button id="both">B · 발굽과 방울</button> <button id="pause" disabled>일시정지</button> <button id="stop">초기화</button></div></section><section id="ritualPanel" aria-label="네 방울의 의례">
+<small>들녘의 의례　/　네 개의 울림</small>
+<p id="ritualState" role="status"></p>
+<div id="answers" role="group" aria-label="번호 키 1부터 4로 선택"></div>
+<button id="sequence">순서대로 듣기</button><button id="quiz" aria-pressed="false">소리 맞히기</button><button id="repeat" hidden>다시 듣기</button><button id="silence">정지</button>
+<aside>방울의 크기와 배치, 거치대, 연주 순서는 상상으로 구성했습니다.</aside>
+</section><dialog id="help" aria-label="전시 안내"><h2>마을에서 듣기</h2><p>1~4번으로 방울을 고정하고 다시 눌러 멈춥니다. 가옥 음향을 끄면 거리와 방향만 남습니다. 켜면 네 가옥의 위치로 반사 지연과 고음 감쇠를 추정합니다. 기마대에서는 고정 청취자 기준으로 가옥 반사를 더합니다. 음향 계수와 주민의 생활 모습은 체험을 위한 가정입니다.</p><p>취락과 마구는 가설적 연출입니다. 진자와 내부 알의 움직임을 단순화한 계산으로 연속 녹음의 음량을 바꿉니다. 실제 유물의 물성이나 충돌음을 측정한 결과가 아닙니다.</p><h2>네 방울의 의례</h2><p>네 가지 녹음을 익힌 뒤 소리 맞히기를 누르세요. 다른 녹음이 무작위 순서로 한 번씩 나옵니다. 소리가 끝난 후 1~4번 키나 이름 버튼으로 답하세요. 퀴즈를 다시 누르면 처음부터 시작합니다. 점수는 저장되지 않습니다.</p><p>음성 안내는 기기의 한국어 음성을 사용합니다. 청음에 집중하려면 끄세요. 안내를 꺼도 화면 읽기 프로그램에서 상태를 확인할 수 있습니다.</p><p>평보·속보·구보는 각각 초속 1.6·3.4·5.6 m로 연출했습니다. 보법과 부착 위치에 따른 소리 변화는 추정이며 자연음은 합성입니다. 발굽은 Joseph SARDIN · BigSoundBank #1854 (CC0), 방울은 조준동 교수의 연속 흔들기 녹음입니다. 거리와 좌우 이동에 따른 음향은 시연용입니다.</p><h2>들녘에서 듣는 청동방울</h2><p>취락과 자연환경은 청동기시대를 상상해 만든 장면입니다. 유물은 확대 전시하며 듣는 거리만 바뀝니다. 음량은 거리에 반비례하도록 연출했습니다.</p><p>국가유산청 〈전 덕산 청동방울 일괄〉 스캔 형상을 유지하고 조준동 교수 사진의 금속 색을 섞었습니다. 실제 표면의 부식 위치와는 다릅니다. 기마병의 팔주령은 사진 기반 복원형이며 내부와 두께는 추정입니다. 공공누리 제1유형.</p><p>조준동 교수 제공 녹음 발췌. 녹음 대상이 원유물인지 복제품인지는 확인되지 않았습니다.</p><form method="dialog"><button>닫기</button></form></dialog>
+<script>window.addEventListener("error",e=>{document.querySelector("#state").textContent="3D 화면을 열지 못했습니다. Chrome에서 WebGL 2를 확인해 주세요. "+e.message})</script><script src="audio.js"></script><script src="scene.js"></script></html>
